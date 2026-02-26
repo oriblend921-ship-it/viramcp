@@ -1,0 +1,13 @@
+# Virabis Design MCP Server - Python Dependencies
+
+# Vector Database
+chromadb>=0.4.0
+
+# Ollama Client
+ollama>=0.1.0
+
+# Progress Bar (for indexer)
+tqdm>=4.65.0
+
+# Optional: Type hints
+typing-extensions>=4.5.0

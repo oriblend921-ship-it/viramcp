@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "virabis-design": {
+      "command": "python",
+      "args": ["C:/virabis/mcp_office/virabis_mcp_server.py"],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "search_design_docs",
+        "get_design_section",
+        "list_design_topics",
+        "get_stats",
+        "search_code",
+        "get_component",
+        "list_bridge_components"
+      ]
+    }
+  }
+}
