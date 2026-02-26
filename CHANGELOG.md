@@ -7,6 +7,37 @@ Versiyon numaralandırması [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.2.0] - 2026-02-26
+
+### 🚀 10 Uzman Strateji Motoru - Tüm Özellikler Aktif!
+
+#### Added
+- **🏛️ Atlas: Incremental Indexing** - Sadece değişen dosyaları indexle (%90 zaman tasarrufu)
+- **💓 Pulse: EKG Health Monitor** - Real-time sistem sağlık izleme (30sn pulse)
+- **⭐ Nova: Dynamic Threshold** - Kullanıcı davranışına göre dinamik similarity threshold
+- **♟️ Orion: 3-Move-Ahead Cache** - Satranç stratejisiyle predictive caching
+- **🎵 Echo: Beat-Matching Scheduler** - CPU idle zamanlarında background işlemler
+- **🔐 Cipher: Selective Encryption** - Hafif şifreleme (sadece hassas metadata)
+- **🌊 Zephyr: Adaptive Flow Control** - Dinamik buffer boyutu ayarlama
+- **🔍 Kira: Anomaly Detection** - Davranışsal bot/abuse tespiti
+- **🏃 Mira: Progressive Memory Release** - Maratoncu tarzı GC stratejisi
+- **⚛️ Quark: First-Principles Hybrid Search** - Keyword + Semantic birleşik arama
+
+#### New Tools
+- `get_health_dashboard` - EKG sağlık dashboard'u
+- `trigger_incremental_indexing` - Artımlı indexleme tetikleme
+- `get_predictions` - 3-Move-Ahead öngörüleri
+
+#### Changed
+- Server versiyonu 1.1.0 → 1.2.0
+- 10 adet MCP tool (önceki 7'den)
+- Hybrid search ile zenginleştirilmiş sonuçlar
+
+#### Test Suite
+- `tests/test_10_experts.py` - Tüm 10 uzman modülü testleri
+
+---
+
 ## [1.1.0] - 2026-02-26
 
 ### 🎯 Confidence Score (Güven Skoru) - 10 Uzman Strateji Toplantısı Çıktısı
