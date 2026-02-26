@@ -1,0 +1,29 @@
+
+/* Virabis Pulse-Sync CSS Animation */
+/* Generated for health state: HEALTHY */
+
+@keyframes logo-pulse {
+    0% { transform: scale(1.0); filter: brightness(1.0); }
+    30% { transform: scale(1.05); filter: brightness(1.2); }
+    50% { transform: scale(1.05); filter: brightness(1.2); }
+    100% { transform: scale(1.0); filter: brightness(1.0); }
+}
+
+@keyframes logo-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-2px); }
+    75% { transform: translateX(2px); }
+}
+
+.logo-pulse-sync {
+    animation: logo-pulse 1.00s ease-in-out infinite;
+    color: #00E5FF;
+    text-shadow: 0 0 10px #00E5FF;
+}
+
+.logo-pulse-sync.critical {
+    animation: logo-pulse 1.00s ease-in-out infinite,
+               logo-shake 0.1s ease-in-out infinite;
+    color: #FF1744;
+    text-shadow: 0 0 20px #FF1744;
+}

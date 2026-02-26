@@ -1,0 +1,26 @@
+{
+  "name": "Virabis Origami-V Logo",
+  "version": "1.0",
+  "levels": {
+    "1": {
+      "name": "Minimal",
+      "vram_kb": 50,
+      "size": "64x64"
+    },
+    "2": {
+      "name": "Half",
+      "vram_kb": 200,
+      "size": "256x128"
+    },
+    "3": {
+      "name": "Full",
+      "vram_kb": 500,
+      "size": "512x256"
+    }
+  },
+  "colors": {
+    "primary": "#1A237E",
+    "secondary": "#00E5FF",
+    "accent": "#FFD700"
+  }
+}
